@@ -1,0 +1,22 @@
+# Tableau temporary and backup files
+*.twbr
+*.tmp
+~*
+*.bak
+Tableau_Temp/
+tableau/**/Backups/
+
+# Extracted data from packaged workbooks
+*.hyper.lock
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Office lock files (e.g. when the data is open in Excel)
+~$*
+
+# Editor folders
+.vscode/
+.idea/
